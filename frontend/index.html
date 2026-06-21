@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Job Recommender</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="card">
+      <h1>💼 AI Job Recommendation System</h1>
+      <p>Find jobs that match your skills using AI</p>
+
+      <div class="input-area">
+        <input type="text" id="skills" placeholder="python, ml, flask">
+        <button id="btn" onclick="getJobs()">Search Jobs</button>
+      </div>
+    </div>
+
+    <div id="loader" class="loader hidden"></div>
+
+    <div id="results"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
